@@ -65,7 +65,7 @@ def get_aqi():
         "city": city,
         "state": state,
         "country": country,
-        "key": AIRVISUAL_API_KEY,
+        "key": AIRVISUAL_API_KEY, 
     }
     response = requests.get(AIRVISUAL_API_URL, params=params)
 
